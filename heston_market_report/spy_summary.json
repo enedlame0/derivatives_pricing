@@ -1,0 +1,25 @@
+{
+  "ticker": "SPY",
+  "expiries": [
+    "2026-03-27",
+    "2026-03-31",
+    "2026-04-02"
+  ],
+  "n_contracts": 36,
+  "params": {
+    "v0": 0.07323551494030398,
+    "kappa": 5.322329048898294,
+    "theta": 0.2545909680104707,
+    "xi": 1.6029900860624475,
+    "rho": -0.9057806165467908
+  },
+  "objective_value": 0.0033166413068366892,
+  "rmse_price": 10.38839381371627,
+  "rmse_iv": 0.003949211354494391,
+  "success": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "mae_price": 10.213031973908603,
+  "max_abs_price_error": 14.742573114713757,
+  "mae_iv": 0.0035675905915060796,
+  "max_abs_iv_error": 0.006413059481557404
+}
